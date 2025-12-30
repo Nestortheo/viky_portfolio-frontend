@@ -1,0 +1,55 @@
+section {
+    padding: 80px 0;
+    text-align: center;
+    color: #333;
+  }
+  
+#about {
+    background-color:#ebd0eb63; /* Deeper soft pink */
+  }
+  
+#portfolio {
+    background-color: #f0f9ff; /* Soft sky blue */
+  }
+  
+#contact {
+    background-color:#ebd0eb63; /* Light cream */
+  }
+  
+  /* Code for Image-Hover swapping pictures one hover */
+.image-swap-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+  }
+  
+.project-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: opacity 0.3s ease;
+    
+  }
+.image-swap-container {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.hover-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+  }
+  
+.image-swap-container:hover .hover-img {
+    opacity: 1;
+  }
+  
+.image-swap-container:hover .main-img {
+    opacity: 0;
+  }

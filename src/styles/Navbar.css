@@ -1,0 +1,108 @@
+/* General Container Styles */
+.navbar-custom .container {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  height: 80px;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar Brand */
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Link Styles */
+.navbar .nav-link {
+  font-weight: 500;
+  padding: 10px 15px;
+  transition: color 0.3s ease;
+  color: white;
+}
+
+.navbar .nav-link:hover {
+  color: #f0ad4e; /* Bootstrap's warning color */
+}
+
+/* Navbar background */
+.navbar-dark.bg-dark {
+  background-color: #1c1c1c !important;
+}
+
+/* Social Icons */
+.navbar-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-left: 1rem;
+}
+
+.navbar-social-icons i {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.navbar-social-icons i:hover {
+  color: #f0ad4e;
+}
+
+
+
+/* Burger Button */
+.navbar-toggler {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: block;
+  z-index: 1100; /* Ensure it's clickable */
+}
+
+.navbar-toggler i {
+  font-size: 1.5rem;
+  color: white;
+}
+
+/* Container styling for collapsed menu */
+/* Collapsed Menu (Mobile) */
+@media (max-width: 992px) {
+  .collapse.navbar-collapse {
+    padding: 1rem;
+    background-color: #1c1c1c;
+    flex-direction: column !important;
+    align-items: flex-start;
+  }
+
+  .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 100%;
+  }
+
+  .navbar-nav .nav-item {
+    width: 100%;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .navbar-nav .nav-link {
+    padding: 0.75rem 1rem;
+    width: 100%;
+    text-align: left;
+    color: #f5f5f5;
+    transition: background-color 0.2s, color 0.2s;
+  }
+
+  .navbar-nav .nav-link:hover {
+    background-color: rgba(240,173,78,0.1);
+    color: #f0ad4e;
+  }
+
+  .navbar-social-icons {
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5rem;
+    gap: 2rem;
+  }
+}
